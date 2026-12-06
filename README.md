@@ -1,1 +1,1 @@
-# design-resoursces
+# design-resources
